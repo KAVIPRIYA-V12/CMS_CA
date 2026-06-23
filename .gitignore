@@ -1,0 +1,5 @@
+node_modules/
+dist/
+dist(1).zip
+.env
+.DS_Store
